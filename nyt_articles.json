@@ -1,18 +1,26 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Biden Aides’ Ties to Consulting and Investment Firms Pose Ethics Test",
-    "snippet": "Links to a consultancy and an investment fund are presenting the incoming Biden administration with its first test of transparency and ethics.",
-    "pub_date": "2020-11-28T16:01:07Z",
-    "url": "https://www.nytimes.com/2020/11/28/us/politics/biden-westexec.html",
+    "headline": "Biden team wants to tackle child care, elder care, preschool in one overarching plan.",
+    "snippet": "",
+    "pub_date": "2020-11-29T21:14:44Z",
+    "url": "https://www.nytimes.com/live/2020/11/29/us/joe-biden-trump/biden-team-wants-to-tackle-child-care-elder-care-preschool-in-one-overarching-plan",
     "section": "U.S."
   },
   {
     "historical_year": 2010,
-    "headline": "War Machines: Recruiting Robots for Combat",
-    "snippet": "New robots — none of them very human-looking — are being designed to handle a broad range of tasks, despite controversy about the impact on future warfare.",
-    "pub_date": "2010-11-28T00:51:25Z",
-    "url": "https://www.nytimes.com/2010/11/28/science/28robot.html",
-    "section": "Science"
+    "headline": "Resources | Teaching With and About Technology",
+    "snippet": "A collection of resources to help teachers and students think through questions about how technology is changing the classroom and the world.",
+    "pub_date": "2010-11-29T20:22:49Z",
+    "url": "https://learning.blogs.nytimes.com/2010/11/29/resources-teaching-with-and-about-technology/",
+    "section": "Education"
+  },
+  {
+    "historical_year": 2005,
+    "headline": "Looking to the future: Rules governing free software face overhaul",
+    "snippet": "",
+    "pub_date": "2005-11-29T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/11/29/business/worldbusiness/looking-to-the-future-rules-governing-free-software.html",
+    "section": "Business"
   }
 ]
