@@ -1,26 +1,66 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Biden team wants to tackle child care, elder care, preschool in one overarching plan.",
-    "snippet": "",
-    "pub_date": "2020-11-29T21:14:44Z",
-    "url": "https://www.nytimes.com/live/2020/11/29/us/joe-biden-trump/biden-team-wants-to-tackle-child-care-elder-care-preschool-in-one-overarching-plan",
+    "headline": "London A.I. Lab Claims Breakthrough That Could Accelerate Drug Discovery",
+    "snippet": "Researchers at DeepMind say they have solved “the protein folding problem,” a task that has bedeviled scientists for more than 50 years.",
+    "pub_date": "2020-11-30T15:36:20Z",
+    "url": "https://www.nytimes.com/2020/11/30/technology/deepmind-ai-protein-folding.html",
+    "section": "Technology"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "‘Trump Is Better’: In Asia, Pro-Democracy Forces Worry About Biden",
+    "snippet": "The president-elect’s aim of returning normalcy to foreign policy has spooked human rights defenders in Asia, who see President Trump as someone who confronted dictators.",
+    "pub_date": "2020-11-30T15:07:04Z",
+    "url": "https://www.nytimes.com/2020/11/30/world/asia/biden-trump-china-asia.html",
+    "section": "World"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "NATO Needs to Adapt Quickly to Stay Relevant for 2030, Report Urges",
+    "snippet": "After France’s president said NATO was suffering “brain death,” the alliance sought advice on how to stay vibrant as it faces new challenges from Russia and China.",
+    "pub_date": "2020-11-30T20:42:20Z",
+    "url": "https://www.nytimes.com/2020/11/30/world/europe/nato-2030-russia-china.html",
+    "section": "World"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "Biden Moves on to Economic Hires",
+    "snippet": "Some of his foreign policy choices present an ethics test: This is your morning tip sheet.",
+    "pub_date": "2020-11-30T12:00:30Z",
+    "url": "https://www.nytimes.com/2020/11/30/us/politics/biden-economic-appointments.html",
     "section": "U.S."
   },
   {
+    "historical_year": 2015,
+    "headline": "Drone Videos Could Help Amazon Sell Prime Subscriptions",
+    "snippet": "Tech companies want to own the airspace for many purposes. They are also looking for regulatory workarounds.",
+    "pub_date": "2015-11-30T21:17:01Z",
+    "url": "https://bits.blogs.nytimes.com/2015/11/30/drone-videos-could-help-amazon-sell-prime-subscriptions/",
+    "section": "Technology"
+  },
+  {
     "historical_year": 2010,
-    "headline": "Resources | Teaching With and About Technology",
-    "snippet": "A collection of resources to help teachers and students think through questions about how technology is changing the classroom and the world.",
-    "pub_date": "2010-11-29T20:22:49Z",
-    "url": "https://learning.blogs.nytimes.com/2010/11/29/resources-teaching-with-and-about-technology/",
-    "section": "Education"
+    "headline": "Reviewing Osteria Morini",
+    "snippet": "This week Sam Sifton reviews Osteria Morini, a casual osteria dedicated to the flavors of Emilia-Romagna.",
+    "pub_date": "2010-11-30T20:12:43Z",
+    "url": "https://dinersjournal.blogs.nytimes.com/2010/11/30/reviewing-osteria-morini/",
+    "section": "Style"
+  },
+  {
+    "historical_year": 2010,
+    "headline": "Osteria Morini",
+    "snippet": "At a new restaurant in SoHo, the chef Michael White puts Italian traditions through the American supersize machine.",
+    "pub_date": "2010-11-30T20:11:42Z",
+    "url": "https://www.nytimes.com/2010/12/01/dining/reviews/01rest.html",
+    "section": "Food"
   },
   {
     "historical_year": 2005,
-    "headline": "Looking to the future: Rules governing free software face overhaul",
-    "snippet": "",
-    "pub_date": "2005-11-29T05:00:00Z",
-    "url": "https://www.nytimes.com/2005/11/29/business/worldbusiness/looking-to-the-future-rules-governing-free-software.html",
+    "headline": "Overhaul of Linux License Could Have Broad Impact",
+    "snippet": "The rules governing the use of most free software programs will be revised for the first time in 15 years, in an open process that begins today.     Free software, once regarded as a tiny counterculture in computing, has become a mainstream technology in recent years, led by the rising popularity of programs like the GNU Linux operating system.  ",
+    "pub_date": "2005-11-30T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/11/30/technology/overhaul-of-linux-license-could-have-broad-impact.html",
     "section": "Business"
   }
 ]
