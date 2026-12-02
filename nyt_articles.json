@@ -1,66 +1,34 @@
 [
   {
     "historical_year": 2020,
-    "headline": "London A.I. Lab Claims Breakthrough That Could Accelerate Drug Discovery",
-    "snippet": "Researchers at DeepMind say they have solved “the protein folding problem,” a task that has bedeviled scientists for more than 50 years.",
-    "pub_date": "2020-11-30T15:36:20Z",
-    "url": "https://www.nytimes.com/2020/11/30/technology/deepmind-ai-protein-folding.html",
-    "section": "Technology"
+    "headline": "Humans Can Help Clean Up Facebook and Twitter",
+    "snippet": "Computers are good at spreading lies. People can help stop them and mitigate the damage they cause.",
+    "pub_date": "2020-12-02T20:13:21Z",
+    "url": "https://www.nytimes.com/2020/12/02/opinion/facebook-twitter-misinformation.html",
+    "section": "Opinion"
   },
   {
     "historical_year": 2020,
-    "headline": "‘Trump Is Better’: In Asia, Pro-Democracy Forces Worry About Biden",
-    "snippet": "The president-elect’s aim of returning normalcy to foreign policy has spooked human rights defenders in Asia, who see President Trump as someone who confronted dictators.",
-    "pub_date": "2020-11-30T15:07:04Z",
-    "url": "https://www.nytimes.com/2020/11/30/world/asia/biden-trump-china-asia.html",
-    "section": "World"
+    "headline": "Biden Made Sure ‘Trump Is Not Going to Be President for Four More Years’",
+    "snippet": "Here’s what Joe Biden had to say about the future in our interview.",
+    "pub_date": "2020-12-02T05:11:45Z",
+    "url": "https://www.nytimes.com/2020/12/02/opinion/biden-interview-mcconnell-china-iran.html",
+    "section": "Opinion"
   },
   {
     "historical_year": 2020,
-    "headline": "NATO Needs to Adapt Quickly to Stay Relevant for 2030, Report Urges",
-    "snippet": "After France’s president said NATO was suffering “brain death,” the alliance sought advice on how to stay vibrant as it faces new challenges from Russia and China.",
-    "pub_date": "2020-11-30T20:42:20Z",
-    "url": "https://www.nytimes.com/2020/11/30/world/europe/nato-2030-russia-china.html",
-    "section": "World"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "Biden Moves on to Economic Hires",
-    "snippet": "Some of his foreign policy choices present an ethics test: This is your morning tip sheet.",
-    "pub_date": "2020-11-30T12:00:30Z",
-    "url": "https://www.nytimes.com/2020/11/30/us/politics/biden-economic-appointments.html",
-    "section": "U.S."
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Drone Videos Could Help Amazon Sell Prime Subscriptions",
-    "snippet": "Tech companies want to own the airspace for many purposes. They are also looking for regulatory workarounds.",
-    "pub_date": "2015-11-30T21:17:01Z",
-    "url": "https://bits.blogs.nytimes.com/2015/11/30/drone-videos-could-help-amazon-sell-prime-subscriptions/",
-    "section": "Technology"
-  },
-  {
-    "historical_year": 2010,
-    "headline": "Reviewing Osteria Morini",
-    "snippet": "This week Sam Sifton reviews Osteria Morini, a casual osteria dedicated to the flavors of Emilia-Romagna.",
-    "pub_date": "2010-11-30T20:12:43Z",
-    "url": "https://dinersjournal.blogs.nytimes.com/2010/11/30/reviewing-osteria-morini/",
-    "section": "Style"
-  },
-  {
-    "historical_year": 2010,
-    "headline": "Osteria Morini",
-    "snippet": "At a new restaurant in SoHo, the chef Michael White puts Italian traditions through the American supersize machine.",
-    "pub_date": "2010-11-30T20:11:42Z",
-    "url": "https://www.nytimes.com/2010/12/01/dining/reviews/01rest.html",
-    "section": "Food"
-  },
-  {
-    "historical_year": 2005,
-    "headline": "Overhaul of Linux License Could Have Broad Impact",
-    "snippet": "The rules governing the use of most free software programs will be revised for the first time in 15 years, in an open process that begins today.     Free software, once regarded as a tiny counterculture in computing, has become a mainstream technology in recent years, led by the rising popularity of programs like the GNU Linux operating system.  ",
-    "pub_date": "2005-11-30T05:00:00Z",
-    "url": "https://www.nytimes.com/2005/11/30/technology/overhaul-of-linux-license-could-have-broad-impact.html",
+    "headline": "The Biden Spin on ‘America First’",
+    "snippet": "The president-elect’s economic team says that it’s all about workers.",
+    "pub_date": "2020-12-02T12:13:23Z",
+    "url": "https://www.nytimes.com/2020/12/02/business/dealbook/biden-economy-workers.html",
     "section": "Business"
+  },
+  {
+    "historical_year": 2010,
+    "headline": "Elsewhere: Chinese Internet Catchphrases",
+    "snippet": "China’s People’s Daily published a selection of internet buzzwords proposed by Chinese netizens.",
+    "pub_date": "2010-12-02T19:00:49Z",
+    "url": "https://schott.blogs.nytimes.com/2010/12/02/elsewhere-chinese-internet-catchphrases/",
+    "section": "Opinion"
   }
 ]
