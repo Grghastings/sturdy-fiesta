@@ -1,34 +1,42 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Humans Can Help Clean Up Facebook and Twitter",
-    "snippet": "Computers are good at spreading lies. People can help stop them and mitigate the damage they cause.",
-    "pub_date": "2020-12-02T20:13:21Z",
-    "url": "https://www.nytimes.com/2020/12/02/opinion/facebook-twitter-misinformation.html",
-    "section": "Opinion"
+    "headline": "Google Researcher Says She Was Fired Over Paper Highlighting Bias in A.I.",
+    "snippet": "Timnit Gebru, one of the few Black women in her field, had voiced exasperation over the company’s response to efforts to increase minority hiring.",
+    "pub_date": "2020-12-03T23:01:41Z",
+    "url": "https://www.nytimes.com/2020/12/03/technology/google-researcher-timnit-gebru.html",
+    "section": "Technology"
   },
   {
     "historical_year": 2020,
-    "headline": "Biden Made Sure ‘Trump Is Not Going to Be President for Four More Years’",
-    "snippet": "Here’s what Joe Biden had to say about the future in our interview.",
-    "pub_date": "2020-12-02T05:11:45Z",
-    "url": "https://www.nytimes.com/2020/12/02/opinion/biden-interview-mcconnell-china-iran.html",
-    "section": "Opinion"
+    "headline": "Cyberattacks Discovered on Vaccine Distribution Operations",
+    "snippet": "IBM has found that companies and governments have been targeted by unknown attackers, prompting a warning from the Homeland Security Department.",
+    "pub_date": "2020-12-03T10:00:14Z",
+    "url": "https://www.nytimes.com/2020/12/03/us/politics/vaccine-cyberattacks.html",
+    "section": "U.S."
   },
   {
     "historical_year": 2020,
-    "headline": "The Biden Spin on ‘America First’",
-    "snippet": "The president-elect’s economic team says that it’s all about workers.",
-    "pub_date": "2020-12-02T12:13:23Z",
-    "url": "https://www.nytimes.com/2020/12/02/business/dealbook/biden-economy-workers.html",
+    "headline": "Who Got Rescued?",
+    "snippet": "Just 1 percent of borrowers received a quarter of P.P.P. loans.",
+    "pub_date": "2020-12-03T12:06:46Z",
+    "url": "https://www.nytimes.com/2020/12/03/business/dealbook/ppp-loans-data.html",
     "section": "Business"
   },
   {
-    "historical_year": 2010,
-    "headline": "Elsewhere: Chinese Internet Catchphrases",
-    "snippet": "China’s People’s Daily published a selection of internet buzzwords proposed by Chinese netizens.",
-    "pub_date": "2010-12-02T19:00:49Z",
-    "url": "https://schott.blogs.nytimes.com/2010/12/02/elsewhere-chinese-internet-catchphrases/",
-    "section": "Opinion"
+    "historical_year": 2015,
+    "headline": "Questions Follow Closing of Beijing Art Show on Violence Against Women",
+    "snippet": "Some reports suggested the government had banned the exhibition, but several participants said the gallery, not the authorities, had called it off.",
+    "pub_date": "2015-12-03T02:25:57Z",
+    "url": "https://www.nytimes.com/2015/12/03/world/asia/questions-follow-closing-of-beijing-art-show-on-violence-against-women.html",
+    "section": "World"
+  },
+  {
+    "historical_year": 2000,
+    "headline": "ART",
+    "snippet": "Christopher Benfey reviews selection of art books; drawings (M)",
+    "pub_date": "2000-12-03T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/03/books/art.html",
+    "section": "Books"
   }
 ]
