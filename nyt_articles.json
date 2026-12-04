@@ -1,42 +1,74 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Google Researcher Says She Was Fired Over Paper Highlighting Bias in A.I.",
-    "snippet": "Timnit Gebru, one of the few Black women in her field, had voiced exasperation over the company’s response to efforts to increase minority hiring.",
-    "pub_date": "2020-12-03T23:01:41Z",
-    "url": "https://www.nytimes.com/2020/12/03/technology/google-researcher-timnit-gebru.html",
+    "headline": "Why ‘Wonder Woman’ at Home Matters",
+    "snippet": "The Netflix model is winning, and the entertainment industry may be changed forever.",
+    "pub_date": "2020-12-04T17:51:09Z",
+    "url": "https://www.nytimes.com/2020/12/04/technology/wonder-woman-streaming.html",
     "section": "Technology"
   },
   {
     "historical_year": 2020,
-    "headline": "Cyberattacks Discovered on Vaccine Distribution Operations",
-    "snippet": "IBM has found that companies and governments have been targeted by unknown attackers, prompting a warning from the Homeland Security Department.",
-    "pub_date": "2020-12-03T10:00:14Z",
-    "url": "https://www.nytimes.com/2020/12/03/us/politics/vaccine-cyberattacks.html",
-    "section": "U.S."
+    "headline": "Three Steps for Safe Living",
+    "snippet": "Make sense of the news, every day, with David Leonhardt.",
+    "pub_date": "2020-12-04T11:16:41Z",
+    "url": "https://www.nytimes.com/2020/12/04/briefing/california-covid-restrictions-warner-bros-stimulus.html",
+    "section": "Briefing"
   },
   {
     "historical_year": 2020,
-    "headline": "Who Got Rescued?",
-    "snippet": "Just 1 percent of borrowers received a quarter of P.P.P. loans.",
-    "pub_date": "2020-12-03T12:06:46Z",
-    "url": "https://www.nytimes.com/2020/12/03/business/dealbook/ppp-loans-data.html",
+    "headline": "Some Ideas for Fixing America",
+    "snippet": "Experts weigh in with one thing to do right now.",
+    "pub_date": "2020-12-04T12:09:59Z",
+    "url": "https://www.nytimes.com/2020/12/04/business/dealbook/how-to-fix-america.html",
     "section": "Business"
   },
   {
     "historical_year": 2015,
-    "headline": "Questions Follow Closing of Beijing Art Show on Violence Against Women",
-    "snippet": "Some reports suggested the government had banned the exhibition, but several participants said the gallery, not the authorities, had called it off.",
-    "pub_date": "2015-12-03T02:25:57Z",
-    "url": "https://www.nytimes.com/2015/12/03/world/asia/questions-follow-closing-of-beijing-art-show-on-violence-against-women.html",
+    "headline": "As Aging Population Grows, So Do Robotic Health Aides",
+    "snippet": "Roboticists and physicians predict that a new wave of technological advances, including drones, will help older adults stay at home longer.",
+    "pub_date": "2015-12-04T11:00:18Z",
+    "url": "https://www.nytimes.com/2015/12/08/science/as-aging-population-grows-so-do-robotic-health-aides.html",
+    "section": "Science"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "What’s on This Week Around the World",
+    "snippet": "Exotic prints go on display in Paris, D.J.s tour Australia, and a trove of rarely seen artworks are on show in Tehran.",
+    "pub_date": "2015-12-04T15:08:47Z",
+    "url": "https://artsbeat.blogs.nytimes.com/2015/12/04/whats-on-this-week-around-the-world-53/",
+    "section": "Arts"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Automation Is a Job Engine, New Research Says",
+    "snippet": "A new study finds that technology increases job growth in occupations: Rather than displacing employees, it changes the nature of their work.",
+    "pub_date": "2015-12-04T03:45:38Z",
+    "url": "https://bits.blogs.nytimes.com/2015/12/03/automation-is-a-job-engine-new-research-says/",
+    "section": "Technology"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Theater Listings for Dec. 4-10",
+    "snippet": "",
+    "pub_date": "2015-12-04T00:52:49Z",
+    "url": "https://www.nytimes.com/2015/12/04/theater/theater-listings-for-dec-4-10.html",
+    "section": "Theater"
+  },
+  {
+    "historical_year": 2010,
+    "headline": "China: 2 Intellectuals Barred From Leaving the Country",
+    "snippet": "Chinese authorities stopped the two presumable because they are trying to keep Chinese intellectuals from attending the Nobel Peace Prize ceremony in Norway next Friday.",
+    "pub_date": "2010-12-04T00:45:56Z",
+    "url": "https://www.nytimes.com/2010/12/04/world/asia/04briefs-Nobel.html",
     "section": "World"
   },
   {
-    "historical_year": 2000,
-    "headline": "ART",
-    "snippet": "Christopher Benfey reviews selection of art books; drawings (M)",
-    "pub_date": "2000-12-03T05:00:00Z",
-    "url": "https://www.nytimes.com/2000/12/03/books/art.html",
-    "section": "Books"
+    "historical_year": 2005,
+    "headline": "In Morocco, One Man's Oasis Is Another's Watering Hole",
+    "snippet": "AS the sandstorm grew suddenly fierce, I hopped onto the camel and my turban unraveled in the wind. Raindrops strafed my face, and the startled camel growled like a creature from ''Star Wars.'' Abbas, my guide, rolled his eyes. I couldn't blame him. This was not the way I'd envisioned making my entrance into the great Sahara.      I'd traveled to the southern edge of Morocco last August, looking for a real-life oasis in one of the world's most forbidding landscapes. But aside from a little blowing sand, this desert, reached after weeks of suffocating train, bus and car rides from Casablanca, was not turning out to be very forbidding at all.  ",
+    "pub_date": "2005-12-04T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/12/04/travel/in-morocco-one-mans-oasis-is-anothers-watering-hole.html",
+    "section": "Travel"
   }
 ]
