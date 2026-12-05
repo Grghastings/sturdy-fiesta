@@ -1,74 +1,34 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Why ‘Wonder Woman’ at Home Matters",
-    "snippet": "The Netflix model is winning, and the entertainment industry may be changed forever.",
-    "pub_date": "2020-12-04T17:51:09Z",
-    "url": "https://www.nytimes.com/2020/12/04/technology/wonder-woman-streaming.html",
+    "headline": "Police Drones Are Starting to Think for Themselves",
+    "snippet": "In one Southern California city, flying drones with artificial intelligence are aiding investigations while presenting new civil rights questions.",
+    "pub_date": "2020-12-05T10:00:17Z",
+    "url": "https://www.nytimes.com/2020/12/05/technology/police-drones.html",
     "section": "Technology"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "Three Steps for Safe Living",
-    "snippet": "Make sense of the news, every day, with David Leonhardt.",
-    "pub_date": "2020-12-04T11:16:41Z",
-    "url": "https://www.nytimes.com/2020/12/04/briefing/california-covid-restrictions-warner-bros-stimulus.html",
-    "section": "Briefing"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "Some Ideas for Fixing America",
-    "snippet": "Experts weigh in with one thing to do right now.",
-    "pub_date": "2020-12-04T12:09:59Z",
-    "url": "https://www.nytimes.com/2020/12/04/business/dealbook/how-to-fix-america.html",
-    "section": "Business"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "As Aging Population Grows, So Do Robotic Health Aides",
-    "snippet": "Roboticists and physicians predict that a new wave of technological advances, including drones, will help older adults stay at home longer.",
-    "pub_date": "2015-12-04T11:00:18Z",
-    "url": "https://www.nytimes.com/2015/12/08/science/as-aging-population-grows-so-do-robotic-health-aides.html",
-    "section": "Science"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "What’s on This Week Around the World",
-    "snippet": "Exotic prints go on display in Paris, D.J.s tour Australia, and a trove of rarely seen artworks are on show in Tehran.",
-    "pub_date": "2015-12-04T15:08:47Z",
-    "url": "https://artsbeat.blogs.nytimes.com/2015/12/04/whats-on-this-week-around-the-world-53/",
-    "section": "Arts"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Automation Is a Job Engine, New Research Says",
-    "snippet": "A new study finds that technology increases job growth in occupations: Rather than displacing employees, it changes the nature of their work.",
-    "pub_date": "2015-12-04T03:45:38Z",
-    "url": "https://bits.blogs.nytimes.com/2015/12/03/automation-is-a-job-engine-new-research-says/",
-    "section": "Technology"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Theater Listings for Dec. 4-10",
-    "snippet": "",
-    "pub_date": "2015-12-04T00:52:49Z",
-    "url": "https://www.nytimes.com/2015/12/04/theater/theater-listings-for-dec-4-10.html",
-    "section": "Theater"
-  },
-  {
-    "historical_year": 2010,
-    "headline": "China: 2 Intellectuals Barred From Leaving the Country",
-    "snippet": "Chinese authorities stopped the two presumable because they are trying to keep Chinese intellectuals from attending the Nobel Peace Prize ceremony in Norway next Friday.",
-    "pub_date": "2010-12-04T00:45:56Z",
-    "url": "https://www.nytimes.com/2010/12/04/world/asia/04briefs-Nobel.html",
-    "section": "World"
   },
   {
     "historical_year": 2005,
-    "headline": "In Morocco, One Man's Oasis Is Another's Watering Hole",
-    "snippet": "AS the sandstorm grew suddenly fierce, I hopped onto the camel and my turban unraveled in the wind. Raindrops strafed my face, and the startled camel growled like a creature from ''Star Wars.'' Abbas, my guide, rolled his eyes. I couldn't blame him. This was not the way I'd envisioned making my entrance into the great Sahara.      I'd traveled to the southern edge of Morocco last August, looking for a real-life oasis in one of the world's most forbidding landscapes. But aside from a little blowing sand, this desert, reached after weeks of suffocating train, bus and car rides from Casablanca, was not turning out to be very forbidding at all.  ",
-    "pub_date": "2005-12-04T05:00:00Z",
-    "url": "https://www.nytimes.com/2005/12/04/travel/in-morocco-one-mans-oasis-is-anothers-watering-hole.html",
-    "section": "Travel"
+    "headline": "Golf's Latest Next Big Thing? She's Already a Star in Japan",
+    "snippet": "Ai Miyazato is one of a number of young players bolstering popularity of LPGA, and is already huge star in Japan; photo (M)",
+    "pub_date": "2005-12-05T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/12/05/sports/golf/golfs-latest-next-big-thing-shes-already-a-star-in-japan.html",
+    "section": "Sports"
+  },
+  {
+    "historical_year": 2005,
+    "headline": "Roundup: Real Madrid fires Coach Luxemburgo",
+    "snippet": "",
+    "pub_date": "2005-12-05T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/12/05/sports/roundup-real-madrid-fires-coach-luxemburgo.html",
+    "section": "Sports"
+  },
+  {
+    "historical_year": 2005,
+    "headline": "News Summary",
+    "snippet": " INTERNATIONAL   A3-14    Sunni Politicians Face Enemies From All Sides  Claiming to speak for the insurgency, Sunni politicians who committed themselves to taking part in the campaign for the elections on Dec. 15 have denounced the Shiite-led government and American forces. Yet they are hounded by zealous Sunni militants who reject any involvement in the political process and brand those politicians as traitors.   A1    The taking of an abandoned youth center by marines illustrated a new approach to taming the Anbar Province area, where the military has been conducting raids for months: first sweep a town, then immediately garrison it and begin reconstruction. Just as important, Iraqi forces are an integral component of the strategy.   A1    Ayad Allawi, at left, the former prime minister of Iraq, was attacked by a mob during a campaign visit to the Shiite holy city of Najaf. Mr. Allawi, who escaped unharmed, later characterized the attack as an assassination attempt.   A8    Rice to Speak About Prisons  Secretary of State Condoleezza Rice plans to offer the Bush administration's first studied defense in the controversy over reports of a network of secret prisons for terror suspects in several European countries, though a senior aide said Ms. Rice would not confirm that the prisons exist.   A3    Chávez Wins Election  Venezuela's firebrand president, Hugo Chávez, took overwhelming control of the National Assembly and increased his government's majority after five major opposition parties boycotted a national election for all 167 congressional seats.   A6    Protest in Hong Kong  A huge throng of pro-democracy protesters poured through the skyscraper canyons of Hong Kong, defying warnings from senior Chinese officials who refuse to set a timetable for general elections there.   A6    Bomber Attacks Canadians  A suicide bomber threw himself at a convoy of passing Canadian troops in Kandahar, Afghanistan, killing himself and a passing civilian, and wounding several other civilians and a police officer.   A8    U.N. Official Expects Ousting  Carina Perelli, the head of the United Nations electoral division, acknowledged that she expected to receive a dismissal notice, a move that would come barely a week before crucial elections in Iraq that her office helped organize.   A8    Incumbent Leads Kazakh Vote  The election for president in Kazakhstan passed peacefully, and early signs indicated that President Nursultan Nazarbayev, the former Communist boss who has ruled this country since it declared independence from the Soviet Union, was heading to a landslide victory over four opponents.   A12    NATIONAL   A16-21    Medicare Drug BenefitIs Tough Sell to Elderly  Congressional Republicans are meeting with retirees around the country trying to confront confusion and apprehension surrounding the new Medicare prescription drug benefit, which Democrats feel could be a large problem for Republicans in the midterm elections.   A1    White House May See Changes  The White House chief of staff, Andrew H. Card Jr., who has been mentioned as the next Treasury Secretary, is just one of the staff members whose job titles in the administration may change in the near future.   A17    Immigration Plan Splits Town  Longmont, Colo., in what is probably the most liberal corner of the state, is hiring someone to help integrate the town's Mexican immigrant population into the larger community. But some residents feel the integration program would accommodate illegal immigrants and those reluctant to adapt.   A16    Navy Wants to Expand  The Navy wants to increase the size of its fleet to 313 ships by 2020, reversing years of decline in shipbuilding and adding dozens of new warships designed to defeat emerging adversaries, senior Defense Department officials said.   A16    Bad Luck After Jackpot  Mack W. Metcalf and his estranged second wife, Virginia G. Merida, shared the $34 million jackpot from a winning lottery ticket. Now after their good luck, both are dead.   A1    Man Scales White House Fence  A man from Arkansas climbed over the fence surrounding the White House while President Bush was inside and was immediately stopped and captured by Secret Service officers.   A18    Verizon Mulls Selling Directory  Verizon Communications, the country's second-largest communications carrier, said it was considering selling or spinning off its directory business to concentrate more on providing wireless, data and phone services.   A16    Nominee Cites Father's Role  Judge Samuel A. Alito Jr. has cited his father, an Italian immigrant and legislative aide, as having had a large role in shaping the way he views government.   A1    Hurricane Inspires Street Art  The hurricane that rocked New Orleans has inspired visual art everywhere: on canvas, T-shirts, refrigerators and tattooed arms and legs. By turns whimsical, angry, despairing and hopeful, the art explores such themes as loss, impermanence and rebirth as it seeks to find a kind of coherence from emotional and physical wreckage.   A20    Kennedy Center Honors  This year's Kennedy Center Honors for lifetime achievement in the performing arts were awarded to Robert Redford, Julie Harris, Tina Turner, Tony Bennett, the ballerina Suzanne Farrell.   A17    NEW YORK/REGION   B1-6    Tardy Insurance Claim May Cost Schools Millions  The Roslyn school board that learned about an administrator's theft from the Long Island district in 2002 failed to file an insurance claim or make public disclosures about the theft. That action has jeopardized the district's chances of collecting insurance on the $11.2 million stolen by former employees.   B1    Sisters Killed in Fatal Crash  Two young sisters who were killed along with a friend in a three-car crash in New Jersey over the weekend were immigrants from South Korea. The identity of the friend has not been disclosed, but law enforcement officials said she was a 20-year-old resident of Korea who was visiting the sisters.   B3    Neediest Cases   B4    SPORTSMONDAY   D1-12    Giants Take Division Lead  The New York Giants defeated the Dallas Cowboys, 17-10, climbing to a record of 8-4 and taking the National Football Conference East lead from the 7-5 Cowboys.   D1    The Cincinnati Bengals defeated the Pittsburgh Steelers, 38-31, and in the process assured themselves of their first winning season since 1990. The win gave Cincinnati a two-game lead in the A.F.C. North division with four games to play.   D6    Knicks Continue to Struggle  The New York Knicks lost to the Boston Celtics at home in Madison Square Garden, 102-99. Stephon Marbury scored a season-high 35 points, but had a team-high five turnovers and missed three straight free throws late in the game.   D3    Japanese Golfer on the Rise  Ai Miyazato of Japan took the tournament's medalist honors at the L.P.G.A. Qualifying School and earned her 2006 L.P.G.A. tour card with a record 12-stroke victory over Libby Smith and Lee Ann Walker Cooper.   D1    Upsets in World Cup Skiing  The victory in the first slalom of the World Cup season went to Giorgio Rocca of Italy, whose combined time of 1 minute 51.72 seconds was nearly a second faster than that of second-place Stephane Tissot of France.   D7    ARTS   E1-8    Children's Literature Collected  The Norton Anthology of Children's Literature is planned for release this month. It is one of the first modern, comprehensive, critical collections of children's literature. And it is intended not for children, but for scholars.   E1    OBITUARIES   B7    Howard Gotlieb  A Boston University archivist who cajoled, charmed and wheedled to snare the papers of notables like the Rev. Dr. Martin Luther King Jr. and Bette Davis, he was 79.   B7    BUSINESS DAY   C1-22    New Deal at the Workplace  The corporate social contract has been transformed for managerial and skilled professional workers in America, with the old loyalty-for-security bargain being replaced by other, often shorter-term incentives.   C1    Traditional phone companies are moving from vast and costly networks -- systems that were managed by legions of workers who received long-term job security -- to new, cheaper technologies that require fewer workers.   C7    The New TV Business Model  As an era of ordering television shows at the push of a button gets under way, new challenges are clouding the landscape in the year ahead: What business models are going to work and who is going to be paid what?   C1    Forecast, With a Grain of Salt  Wall Street economists are notorious for insisting that all is fine even when a downturn is just around the corner, and the few pessimists who regularly prophesy doom are only occasionally right.   C1    Dim Hopes for Trade Talks  The World Trade Organization's ministers still hope to agree on a further lowering of trade barriers when they gather in Hong Kong next week. But politics and economics are pushing in the other direction.   C4    Business Digest   C2    EDITORIAL   A22-23    Editorials: Fixing the game; real border security; Verlyn Klinkenborg on those year-end lists.    Columns: Bob Herbert and Paul Krugman.    Autos   D11  Bridge   E4  Crossword   E6  Metro Diary   B2  TV Listings   E8  Weather   B8",
+    "pub_date": "2005-12-05T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/12/05/nyregion/news-summary.html",
+    "section": "New York"
   }
 ]
