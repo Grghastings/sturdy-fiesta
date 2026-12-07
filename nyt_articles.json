@@ -1,26 +1,10 @@
 [
   {
-    "historical_year": 2020,
-    "headline": "Beeps and Boops",
-    "snippet": "Barb Lin opens our solving week.",
-    "pub_date": "2020-12-06T23:00:05Z",
-    "url": "https://www.nytimes.com/2020/12/06/crosswords/daily-puzzle-2020-12-07.html",
-    "section": "Gameplay"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "The Week in Business: The Future of Chicken, and More Stimulus Chatter",
-    "snippet": "A big step for lab-grown meat. A smaller step toward stimulus talks. And a sprint to stop vaccine misinformation.",
-    "pub_date": "2020-12-06T12:00:03Z",
-    "url": "https://www.nytimes.com/2020/12/06/business/the-week-in-business-the-future-of-chicken-and-more-stimulus-chatter.html",
-    "section": "Business"
-  },
-  {
-    "historical_year": 2005,
-    "headline": "Dry times at the Saharan oasis",
-    "snippet": "",
-    "pub_date": "2005-12-06T05:00:00Z",
-    "url": "https://www.nytimes.com/2005/12/06/travel/dry-times-at-the-saharan-oasis.html",
-    "section": "Travel"
+    "historical_year": 2010,
+    "headline": "Restaurant Owners Who Rule the Dining Room",
+    "snippet": "The death of Elaine Kaufman, who ruled Elaine’s for the better part of five decades, was a blow for a struggling population in the ecosystem of Manhattan restaurants: the owner who is also a host.",
+    "pub_date": "2010-12-07T23:53:04Z",
+    "url": "https://www.nytimes.com/2010/12/08/dining/08note.html",
+    "section": "Food"
   }
 ]
