@@ -1,10 +1,18 @@
 [
   {
-    "historical_year": 2010,
-    "headline": "Restaurant Owners Who Rule the Dining Room",
-    "snippet": "The death of Elaine Kaufman, who ruled Elaine’s for the better part of five decades, was a blow for a struggling population in the ecosystem of Manhattan restaurants: the owner who is also a host.",
-    "pub_date": "2010-12-07T23:53:04Z",
-    "url": "https://www.nytimes.com/2010/12/08/dining/08note.html",
-    "section": "Food"
+    "historical_year": 2015,
+    "headline": "Terrorists Mock Bids to End Use of Social Media",
+    "snippet": "Politicians and even some technologists say Silicon Valley’s efforts to crack down on the use of social media and other technologies like encryption by terrorists have been toothless.",
+    "pub_date": "2015-12-08T02:04:17Z",
+    "url": "https://www.nytimes.com/2015/12/08/technology/terrorists-mock-bids-to-end-use-of-social-media.html",
+    "section": "Technology"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "The Non-Quarterback, Non-Running Back Heisman",
+    "snippet": "Give the beefy guys some consideration; and here’s another reason to put the Redskins name to rest.",
+    "pub_date": "2015-12-08T13:04:32Z",
+    "url": "https://www.nytimes.com/2015/12/09/upshot/the-non-quarterback-non-running-back-heisman.html",
+    "section": "The Upshot"
   }
 ]
