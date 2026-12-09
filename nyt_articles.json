@@ -1,18 +1,26 @@
 [
   {
-    "historical_year": 2015,
-    "headline": "Terrorists Mock Bids to End Use of Social Media",
-    "snippet": "Politicians and even some technologists say Silicon Valley’s efforts to crack down on the use of social media and other technologies like encryption by terrorists have been toothless.",
-    "pub_date": "2015-12-08T02:04:17Z",
-    "url": "https://www.nytimes.com/2015/12/08/technology/terrorists-mock-bids-to-end-use-of-social-media.html",
+    "historical_year": 2020,
+    "headline": "Google Chief Apologizes for A.I. Researcher’s Dismissal",
+    "snippet": "The researchers, one of the company’s best-known Black female employees, said she was fired last week.",
+    "pub_date": "2020-12-09T21:32:42Z",
+    "url": "https://www.nytimes.com/2020/12/09/technology/timnit-gebru-google-pichai.html",
     "section": "Technology"
   },
   {
+    "historical_year": 2020,
+    "headline": "Priorities for a Post-Pandemic World",
+    "snippet": "A panel of experts debate what post-Covid policy should focus on.",
+    "pub_date": "2020-12-09T12:11:16Z",
+    "url": "https://www.nytimes.com/2020/12/09/business/dealbook/pandemic-policy-covid.html",
+    "section": "Business"
+  },
+  {
     "historical_year": 2015,
-    "headline": "The Non-Quarterback, Non-Running Back Heisman",
-    "snippet": "Give the beefy guys some consideration; and here’s another reason to put the Redskins name to rest.",
-    "pub_date": "2015-12-08T13:04:32Z",
-    "url": "https://www.nytimes.com/2015/12/09/upshot/the-non-quarterback-non-running-back-heisman.html",
-    "section": "The Upshot"
+    "headline": "Tech Toys to Inspire a Child’s Imagination",
+    "snippet": "These interactive toys incorporate various technologies including virtual reality, animation and robotics.",
+    "pub_date": "2015-12-09T21:13:00Z",
+    "url": "https://www.nytimes.com/2015/12/10/technology/personaltech/tech-toys-to-inspire-a-childs-imagination.html",
+    "section": "Technology"
   }
 ]
