@@ -1,26 +1,90 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Google Chief Apologizes for A.I. Researcher’s Dismissal",
-    "snippet": "The researchers, one of the company’s best-known Black female employees, said she was fired last week.",
-    "pub_date": "2020-12-09T21:32:42Z",
-    "url": "https://www.nytimes.com/2020/12/09/technology/timnit-gebru-google-pichai.html",
-    "section": "Technology"
+    "headline": "Give the A.I. Economy a Human Touch",
+    "snippet": "Embracing artificial intelligence can help us create a new, equitable social contract — but only if we remember what makes us human.",
+    "pub_date": "2020-12-10T18:00:12Z",
+    "url": "https://www.nytimes.com/2020/12/10/opinion/artificial-intelligence-economy.html",
+    "section": "Opinion"
   },
   {
     "historical_year": 2020,
-    "headline": "Priorities for a Post-Pandemic World",
-    "snippet": "A panel of experts debate what post-Covid policy should focus on.",
-    "pub_date": "2020-12-09T12:11:16Z",
-    "url": "https://www.nytimes.com/2020/12/09/business/dealbook/pandemic-policy-covid.html",
+    "headline": "Smarter Traffic Lights, Calmer Commuters",
+    "snippet": "Advances in technology may come to a corner near you, easing traffic and possibly helping the environment.",
+    "pub_date": "2020-12-10T11:00:07Z",
+    "url": "https://www.nytimes.com/2020/12/10/business/smart-traffic-lights.html",
+    "section": "Business"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "How Washington and Silicon Valley Agree to Disagree on Taming Big Tech",
+    "snippet": "A group of experts gathered to debate privacy, competition and what to do — if anything — about tech giants’ growing power.",
+    "pub_date": "2020-12-10T11:00:04Z",
+    "url": "https://www.nytimes.com/2020/12/10/business/dealbook/tech-antitrust-policy-debate.html",
+    "section": "Business"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "Who Wants to Undo Facebook?",
+    "snippet": "The F.T.C. and more than 40 states seek to break up the tech giant.",
+    "pub_date": "2020-12-10T12:38:58Z",
+    "url": "https://www.nytimes.com/2020/12/10/business/dealbook/facebook-undo-lawsuits.html",
     "section": "Business"
   },
   {
     "historical_year": 2015,
-    "headline": "Tech Toys to Inspire a Child’s Imagination",
-    "snippet": "These interactive toys incorporate various technologies including virtual reality, animation and robotics.",
-    "pub_date": "2015-12-09T21:13:00Z",
-    "url": "https://www.nytimes.com/2015/12/10/technology/personaltech/tech-toys-to-inspire-a-childs-imagination.html",
+    "headline": "A Learning Advance in Artificial Intelligence Rivals Human Abilities",
+    "snippet": "An article in the journal Science reported a type of machine learning that outperformed human capabilities for a narrow range of vision-related tasks.",
+    "pub_date": "2015-12-10T19:04:33Z",
+    "url": "https://www.nytimes.com/2015/12/11/science/an-advance-in-artificial-intelligence-rivals-human-vision-abilities.html",
+    "section": "Science"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "The End of Work?",
+    "snippet": "When robots start doing all the work, what will be left for humans?",
+    "pub_date": "2015-12-10T09:51:03Z",
+    "url": "https://www.nytimes.com/2015/12/10/opinion/the-end-of-work.html",
+    "section": "Opinion"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Lois Smith Returns to the Stage With ‘Marjorie Prime’",
+    "snippet": "The actress, who made her Broadway debut in 1952, will star in the play at Playwrights Horizons.",
+    "pub_date": "2015-12-10T17:37:05Z",
+    "url": "https://www.nytimes.com/2015/12/13/theater/lois-smith-returns-to-the-stage-with-marjorie-prime.html",
+    "section": "Theater"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Daily Report: The Internet Is Full of Mean People",
+    "snippet": "The Internet is full of terrorist recruiters, trolls, hackers and other ne’er-do-wells. But don’t forget the good stuff.",
+    "pub_date": "2015-12-10T14:47:05Z",
+    "url": "https://bits.blogs.nytimes.com/2015/12/10/daily-report-the-internet-is-full-of-mean-people/",
     "section": "Technology"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Chinese Rights Lawyer’s Trial Over Online Comments to Begin Soon",
+    "snippet": "The long-delayed case is scheduled to start next week, and the Communist Party-controlled court is virtually certain to convict the lawyer, Pu Zhiqiang.",
+    "pub_date": "2015-12-10T11:56:34Z",
+    "url": "https://www.nytimes.com/2015/12/11/world/asia/china-pu-zhiqiang-trial.html",
+    "section": "World"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Theater Listings for Dec. 11-17",
+    "snippet": "",
+    "pub_date": "2015-12-10T23:39:51Z",
+    "url": "https://www.nytimes.com/2015/12/11/theater/theater-listings-for-dec-11-17.html",
+    "section": "Theater"
+  },
+  {
+    "historical_year": 2010,
+    "headline": "Brazilian Artist Wins New $100,000 Prize",
+    "snippet": "And the Ukrainian billionaire who finances the prize really likes her work.",
+    "pub_date": "2010-12-10T21:13:17Z",
+    "url": "https://artsbeat.blogs.nytimes.com/2010/12/10/brazilian-artist-wins-new-100000-prize/",
+    "section": "Arts"
   }
 ]
