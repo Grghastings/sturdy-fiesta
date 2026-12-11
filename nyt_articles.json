@@ -1,90 +1,58 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Give the A.I. Economy a Human Touch",
-    "snippet": "Embracing artificial intelligence can help us create a new, equitable social contract — but only if we remember what makes us human.",
-    "pub_date": "2020-12-10T18:00:12Z",
-    "url": "https://www.nytimes.com/2020/12/10/opinion/artificial-intelligence-economy.html",
-    "section": "Opinion"
+    "headline": "A top House Democrat prods Biden to reopen E.U. trade talks.",
+    "snippet": "",
+    "pub_date": "2020-12-11T14:01:04Z",
+    "url": "https://www.nytimes.com/live/2020/12/11/us/joe-biden-trump/a-top-house-democrat-prods-biden-to-reopen-eu-trade-talks",
+    "section": "U.S."
   },
   {
     "historical_year": 2020,
-    "headline": "Smarter Traffic Lights, Calmer Commuters",
-    "snippet": "Advances in technology may come to a corner near you, easing traffic and possibly helping the environment.",
-    "pub_date": "2020-12-10T11:00:07Z",
-    "url": "https://www.nytimes.com/2020/12/10/business/smart-traffic-lights.html",
+    "headline": "A Top House Democrat Prods Biden to Reopen E.U. Trade Talks",
+    "snippet": "The chairman of the powerful Ways and Means Committee countered the president-elect’s pledge to focus first on domestic priorities.",
+    "pub_date": "2020-12-11T14:00:07Z",
+    "url": "https://www.nytimes.com/2020/12/11/business/economy/neal-biden-europe-trade.html",
     "section": "Business"
   },
   {
     "historical_year": 2020,
-    "headline": "How Washington and Silicon Valley Agree to Disagree on Taming Big Tech",
-    "snippet": "A group of experts gathered to debate privacy, competition and what to do — if anything — about tech giants’ growing power.",
-    "pub_date": "2020-12-10T11:00:04Z",
-    "url": "https://www.nytimes.com/2020/12/10/business/dealbook/tech-antitrust-policy-debate.html",
-    "section": "Business"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "Who Wants to Undo Facebook?",
-    "snippet": "The F.T.C. and more than 40 states seek to break up the tech giant.",
-    "pub_date": "2020-12-10T12:38:58Z",
-    "url": "https://www.nytimes.com/2020/12/10/business/dealbook/facebook-undo-lawsuits.html",
-    "section": "Business"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "A Learning Advance in Artificial Intelligence Rivals Human Abilities",
-    "snippet": "An article in the journal Science reported a type of machine learning that outperformed human capabilities for a narrow range of vision-related tasks.",
-    "pub_date": "2015-12-10T19:04:33Z",
-    "url": "https://www.nytimes.com/2015/12/11/science/an-advance-in-artificial-intelligence-rivals-human-vision-abilities.html",
-    "section": "Science"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "The End of Work?",
-    "snippet": "When robots start doing all the work, what will be left for humans?",
-    "pub_date": "2015-12-10T09:51:03Z",
-    "url": "https://www.nytimes.com/2015/12/10/opinion/the-end-of-work.html",
-    "section": "Opinion"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Lois Smith Returns to the Stage With ‘Marjorie Prime’",
-    "snippet": "The actress, who made her Broadway debut in 1952, will star in the play at Playwrights Horizons.",
-    "pub_date": "2015-12-10T17:37:05Z",
-    "url": "https://www.nytimes.com/2015/12/13/theater/lois-smith-returns-to-the-stage-with-marjorie-prime.html",
-    "section": "Theater"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Daily Report: The Internet Is Full of Mean People",
-    "snippet": "The Internet is full of terrorist recruiters, trolls, hackers and other ne’er-do-wells. But don’t forget the good stuff.",
-    "pub_date": "2015-12-10T14:47:05Z",
-    "url": "https://bits.blogs.nytimes.com/2015/12/10/daily-report-the-internet-is-full-of-mean-people/",
+    "headline": "Give Virus Alert Apps a Shot",
+    "snippet": "These Google and Apple apps work and aren’t stealing all your data. More people should use them.",
+    "pub_date": "2020-12-11T17:31:13Z",
+    "url": "https://www.nytimes.com/2020/12/11/technology/coronavirus-alert-apps.html",
     "section": "Technology"
   },
   {
     "historical_year": 2015,
-    "headline": "Chinese Rights Lawyer’s Trial Over Online Comments to Begin Soon",
-    "snippet": "The long-delayed case is scheduled to start next week, and the Communist Party-controlled court is virtually certain to convict the lawyer, Pu Zhiqiang.",
-    "pub_date": "2015-12-10T11:56:34Z",
-    "url": "https://www.nytimes.com/2015/12/11/world/asia/china-pu-zhiqiang-trial.html",
-    "section": "World"
+    "headline": "Artificial-Intelligence Research Center Is Founded by Silicon Valley Investors",
+    "snippet": "The investors — including Elon Musk, Peter Thiel and Reid Hoffman — said they planned to commit $1 billion to the project long-term, but only small sums to start.",
+    "pub_date": "2015-12-11T21:48:38Z",
+    "url": "https://www.nytimes.com/2015/12/12/science/artificial-intelligence-research-center-is-founded-by-silicon-valley-investors.html",
+    "section": "Science"
   },
   {
     "historical_year": 2015,
-    "headline": "Theater Listings for Dec. 11-17",
-    "snippet": "",
-    "pub_date": "2015-12-10T23:39:51Z",
-    "url": "https://www.nytimes.com/2015/12/11/theater/theater-listings-for-dec-11-17.html",
-    "section": "Theater"
+    "headline": "Daily Report: Machines Outdo Humans in Identifying Characters",
+    "snippet": "A so-called computer-vision program was able to outperform humans in identifying handwritten characters. It is a big step in technology that is already finding its way into items ranging from cars to video-game controllers.",
+    "pub_date": "2015-12-11T14:59:08Z",
+    "url": "https://bits.blogs.nytimes.com/2015/12/11/daily-report-machines-outdo-humans-in-identifying-characters/",
+    "section": "Technology"
   },
   {
-    "historical_year": 2010,
-    "headline": "Brazilian Artist Wins New $100,000 Prize",
-    "snippet": "And the Ukrainian billionaire who finances the prize really likes her work.",
-    "pub_date": "2010-12-10T21:13:17Z",
-    "url": "https://artsbeat.blogs.nytimes.com/2010/12/10/brazilian-artist-wins-new-100000-prize/",
-    "section": "Arts"
+    "historical_year": 2015,
+    "headline": "Viola Davis and Edie Falco Talk Race, Sex and Life Before Stardom",
+    "snippet": "The actresses talk over drinks about the struggles in their early years — waiting tables and eating Spam — and what success means to them today.",
+    "pub_date": "2015-12-11T22:00:18Z",
+    "url": "https://www.nytimes.com/2015/12/13/fashion/viola-davis-and-edie-falco-talk-race-sex-and-life-before-stardom.html",
+    "section": "Style"
+  },
+  {
+    "historical_year": 2000,
+    "headline": "Meeting to Study New Facets of Microelectronic Industry",
+    "snippet": "International Electron Devices annual meeting in San Francisco will explore new ultrasmall world that is opening beneath scale of today's microelectronics industry; there will be presentations from NTT DoCoMo engineers that describe transistors that can be switched on and off based on movement of single electron, and Lucent Technologies researchers will present data storage technology concept in which information is stored in aerosol of floating crystals as small as nanometers, or three-billionths of meter, in diameter; there will also be reports on continued advacnes down curve of Moore's Law, which dictates that size of transistors will continue to shrink for at least another decade or longer (M)",
+    "pub_date": "2000-12-11T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/11/business/meeting-to-study-new-facets-of-microelectronic-industry.html",
+    "section": "Business"
   }
 ]
