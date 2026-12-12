@@ -1,58 +1,18 @@
 [
   {
     "historical_year": 2020,
-    "headline": "A top House Democrat prods Biden to reopen E.U. trade talks.",
-    "snippet": "",
-    "pub_date": "2020-12-11T14:01:04Z",
-    "url": "https://www.nytimes.com/live/2020/12/11/us/joe-biden-trump/a-top-house-democrat-prods-biden-to-reopen-eu-trade-talks",
-    "section": "U.S."
-  },
-  {
-    "historical_year": 2020,
-    "headline": "A Top House Democrat Prods Biden to Reopen E.U. Trade Talks",
-    "snippet": "The chairman of the powerful Ways and Means Committee countered the president-elect’s pledge to focus first on domestic priorities.",
-    "pub_date": "2020-12-11T14:00:07Z",
-    "url": "https://www.nytimes.com/2020/12/11/business/economy/neal-biden-europe-trade.html",
-    "section": "Business"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "Give Virus Alert Apps a Shot",
-    "snippet": "These Google and Apple apps work and aren’t stealing all your data. More people should use them.",
-    "pub_date": "2020-12-11T17:31:13Z",
-    "url": "https://www.nytimes.com/2020/12/11/technology/coronavirus-alert-apps.html",
-    "section": "Technology"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Artificial-Intelligence Research Center Is Founded by Silicon Valley Investors",
-    "snippet": "The investors — including Elon Musk, Peter Thiel and Reid Hoffman — said they planned to commit $1 billion to the project long-term, but only small sums to start.",
-    "pub_date": "2015-12-11T21:48:38Z",
-    "url": "https://www.nytimes.com/2015/12/12/science/artificial-intelligence-research-center-is-founded-by-silicon-valley-investors.html",
-    "section": "Science"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Daily Report: Machines Outdo Humans in Identifying Characters",
-    "snippet": "A so-called computer-vision program was able to outperform humans in identifying handwritten characters. It is a big step in technology that is already finding its way into items ranging from cars to video-game controllers.",
-    "pub_date": "2015-12-11T14:59:08Z",
-    "url": "https://bits.blogs.nytimes.com/2015/12/11/daily-report-machines-outdo-humans-in-identifying-characters/",
-    "section": "Technology"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "Viola Davis and Edie Falco Talk Race, Sex and Life Before Stardom",
-    "snippet": "The actresses talk over drinks about the struggles in their early years — waiting tables and eating Spam — and what success means to them today.",
-    "pub_date": "2015-12-11T22:00:18Z",
-    "url": "https://www.nytimes.com/2015/12/13/fashion/viola-davis-and-edie-falco-talk-race-sex-and-life-before-stardom.html",
-    "section": "Style"
+    "headline": "Build on Common Ground",
+    "snippet": "There is progress to be made on policies most Americans support.",
+    "pub_date": "2020-12-12T19:30:07Z",
+    "url": "https://www.nytimes.com/2020/12/12/opinion/joe-biden-america.html",
+    "section": "Opinion"
   },
   {
     "historical_year": 2000,
-    "headline": "Meeting to Study New Facets of Microelectronic Industry",
-    "snippet": "International Electron Devices annual meeting in San Francisco will explore new ultrasmall world that is opening beneath scale of today's microelectronics industry; there will be presentations from NTT DoCoMo engineers that describe transistors that can be switched on and off based on movement of single electron, and Lucent Technologies researchers will present data storage technology concept in which information is stored in aerosol of floating crystals as small as nanometers, or three-billionths of meter, in diameter; there will also be reports on continued advacnes down curve of Moore's Law, which dictates that size of transistors will continue to shrink for at least another decade or longer (M)",
-    "pub_date": "2000-12-11T05:00:00Z",
-    "url": "https://www.nytimes.com/2000/12/11/business/meeting-to-study-new-facets-of-microelectronic-industry.html",
-    "section": "Business"
+    "headline": "MEANWHILE : That Dog in the Window:An Online Shopping Tale",
+    "snippet": "AIBO, a robotic dog made by Japan's Sony Corporation, comes with infrared sensors, artificial intelligence and voice recognition. It sounded like the ideal thing to order via the Internet. .But with one click of a mouse, I was thrown into a world where",
+    "pub_date": "2000-12-12T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/12/opinion/IHT-meanwhile-that-dog-in-the-windowan-online-shopping-tale.html",
+    "section": "Opinion"
   }
 ]
