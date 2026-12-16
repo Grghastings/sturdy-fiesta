@@ -1,10 +1,50 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Blade Takes Off for the Stock Markets",
-    "snippet": "The private helicopter taxi company is merging with a blank-check fund.",
-    "pub_date": "2020-12-15T12:01:29Z",
-    "url": "https://www.nytimes.com/2020/12/15/business/dealbook/blade-helicopter-spac.html",
-    "section": "Business"
+    "headline": "As China Tracked Muslims, Alibaba Showed Customers How They Could, Too",
+    "snippet": "The website for the tech titan’s cloud business described facial recognition software that could detect members of a minority group whose persecution has drawn international condemnation.",
+    "pub_date": "2020-12-16T17:09:56Z",
+    "url": "https://www.nytimes.com/2020/12/16/technology/alibaba-china-facial-recognition-uighurs.html",
+    "section": "Technology"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Holiday Pop-Ups Multiply, and Other Shopping Events",
+    "snippet": "Muzungu Sisters (ethical fashion), Melissa Joy Manning (jewelry) and Electric Objects (digital art screens) are among the temporary stores.",
+    "pub_date": "2015-12-16T22:56:29Z",
+    "url": "https://www.nytimes.com/2015/12/17/fashion/holiday-pop-ups-multiply-and-other-shopping-events.html",
+    "section": "Fashion"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "A New All-Purpose Hangout for Berlin’s Creative Types",
+    "snippet": "Neu West Berlin does quintuple duty as an artist-run restaurant, exhibition space, club, studio and chef’s residency.",
+    "pub_date": "2015-12-16T14:12:56Z",
+    "url": "https://www.nytimes.com/2015/12/15/t-magazine/food/neu-west-berlin-restaurant-exhibition-space.html",
+    "section": "T Magazine"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Thai Players Move to the Fore of Women’s Golf",
+    "snippet": "After a 90-hole qualifying tournament, eight young golfers from Thailand emerged with L.P.G.A. memberships, aspiring to join a long list of Asians who had influenced the sport.",
+    "pub_date": "2015-12-16T12:00:08Z",
+    "url": "https://www.nytimes.com/2015/12/17/sports/golf/thai-golfers-are-making-gains-in-force-on-the-lpga-tour.html",
+    "section": "Sports"
+  },
+  {
+    "historical_year": 2010,
+    "headline": "Big Bucks and Been-There Fare",
+    "snippet": "The lows and highs of the art year 2010, when some of the more memorable art-related events were at a distance from New York — in Washington, China and Haiti.",
+    "pub_date": "2010-12-16T23:56:50Z",
+    "url": "https://www.nytimes.com/2010/12/19/arts/design/19cotter.html",
+    "section": "Arts"
+  },
+  {
+    "historical_year": 2000,
+    "headline": "Think Tank; A Band With a Lot More to Offer Than Talented Trumpeters",
+    "snippet": "Think Tank column discusses Thai Elephant Orchestra, made up of elephants at Thai Elephant Conservation Center; photo (M)",
+    "pub_date": "2000-12-16T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/16/arts/think-tank-a-band-with-a-lot-more-to-offer-than-talented-trumpeters.html",
+    "section": "Arts"
   }
 ]
