@@ -1,26 +1,34 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Waste, Negligence and Cronyism: Inside Britain’s Pandemic Spending",
-    "snippet": "In the desperate scramble for protective gear and other equipment, political insiders reaped billions.",
-    "pub_date": "2020-12-17T05:11:01Z",
-    "url": "https://www.nytimes.com/interactive/2020/12/17/world/europe/britain-covid-contracts.html",
-    "section": "World"
+    "headline": "How to Reset the Relationship Between the U.S. and China",
+    "snippet": "A group of experts gathered to debate the prospects for cooperation and competition between the world’s most powerful economies.",
+    "pub_date": "2020-12-18T11:00:06Z",
+    "url": "https://www.nytimes.com/2020/12/18/business/dealbook/us-china-relations-debate.html",
+    "section": "Business"
   },
   {
-    "historical_year": 2010,
-    "headline": "A Racing Rush, With a Ferrari or an ’83 Toyota",
-    "snippet": "Gran Turismo 5 offers excitement, whether in 3-D or old-fashioned 2-D.",
-    "pub_date": "2010-12-17T23:31:05Z",
-    "url": "https://www.nytimes.com/2010/12/18/arts/video-games/18turismo.html",
+    "historical_year": 2020,
+    "headline": "Swapping Songs With Chess Grandmaster Garry Kasparov",
+    "snippet": "Music brought a critic and a guest together, in a conversation about Bach, Beethoven, chess and politics.",
+    "pub_date": "2020-12-18T15:00:06Z",
+    "url": "https://www.nytimes.com/2020/12/18/arts/music/garry-kasparov-classical-music.html",
     "section": "Arts"
   },
   {
-    "historical_year": 2010,
-    "headline": "When the Art Stared Back and Other Trends",
-    "snippet": "This year in art featured an unwelcome revival of the culture wars, a rise in participatory art and a strong presence by female artists on all fronts.",
-    "pub_date": "2010-12-17T00:01:50Z",
-    "url": "https://www.nytimes.com/2010/12/19/arts/design/19smith.html",
-    "section": "Arts"
+    "historical_year": 2015,
+    "headline": "The 2015 Sidney Awards",
+    "snippet": "Here is Part I of a selection of the year’s best long-form essays.",
+    "pub_date": "2015-12-18T08:20:03Z",
+    "url": "https://www.nytimes.com/2015/12/18/opinion/the-2015-sidney-awards.html",
+    "section": "Opinion"
+  },
+  {
+    "historical_year": 2005,
+    "headline": "Enigmatic",
+    "snippet": "George Johnson reviews book The Man Who Knew Too Much: Alan Turing and the Invention of the Computer by David Leavitt; photo (M)",
+    "pub_date": "2005-12-18T05:00:00Z",
+    "url": "https://www.nytimes.com/2005/12/18/books/review/enigmatic.html",
+    "section": "Books"
   }
 ]
