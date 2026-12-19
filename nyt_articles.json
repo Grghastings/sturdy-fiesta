@@ -1,34 +1,26 @@
 [
   {
     "historical_year": 2020,
-    "headline": "How to Reset the Relationship Between the U.S. and China",
-    "snippet": "A group of experts gathered to debate the prospects for cooperation and competition between the world’s most powerful economies.",
-    "pub_date": "2020-12-18T11:00:06Z",
-    "url": "https://www.nytimes.com/2020/12/18/business/dealbook/us-china-relations-debate.html",
-    "section": "Business"
-  },
-  {
-    "historical_year": 2020,
-    "headline": "Swapping Songs With Chess Grandmaster Garry Kasparov",
-    "snippet": "Music brought a critic and a guest together, in a conversation about Bach, Beethoven, chess and politics.",
-    "pub_date": "2020-12-18T15:00:06Z",
-    "url": "https://www.nytimes.com/2020/12/18/arts/music/garry-kasparov-classical-music.html",
-    "section": "Arts"
+    "headline": "Cyberpunk 2077 Was Supposed to Be the Biggest Video Game of the Year. What Happened?",
+    "snippet": "Nearly a decade of hype led to a troubled release riddled with glitches, a livid fan base, refunds for potentially millions of players and a possible class-action lawsuit.",
+    "pub_date": "2020-12-19T20:00:12Z",
+    "url": "https://www.nytimes.com/2020/12/19/style/cyberpunk-2077-video-game-disaster.html",
+    "section": "Style"
   },
   {
     "historical_year": 2015,
-    "headline": "The 2015 Sidney Awards",
-    "snippet": "Here is Part I of a selection of the year’s best long-form essays.",
-    "pub_date": "2015-12-18T08:20:03Z",
-    "url": "https://www.nytimes.com/2015/12/18/opinion/the-2015-sidney-awards.html",
+    "headline": "Why Do I Have to Call This App ‘Julie’?",
+    "snippet": "The latest technology is stuck in the oldest stereotypes.",
+    "pub_date": "2015-12-19T19:30:23Z",
+    "url": "https://www.nytimes.com/2015/12/20/opinion/sunday/why-do-i-have-to-call-this-app-julie.html",
     "section": "Opinion"
   },
   {
-    "historical_year": 2005,
-    "headline": "Enigmatic",
-    "snippet": "George Johnson reviews book The Man Who Knew Too Much: Alan Turing and the Invention of the Computer by David Leavitt; photo (M)",
-    "pub_date": "2005-12-18T05:00:00Z",
-    "url": "https://www.nytimes.com/2005/12/18/books/review/enigmatic.html",
-    "section": "Books"
+    "historical_year": 2000,
+    "headline": "MUSIC REVIEW; From Under His Other Hat, A Conductor's Night of Firsts",
+    "snippet": "Anthony Tommasini reviews concert of works by Esa-Pekka Salonen, featured composer in Carnegie Hall's Making Music Series, at Weill Recital Hall; Salonen is conductor of Los Angeles Philharmonic; photo (M)",
+    "pub_date": "2000-12-19T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/19/arts/music-review-from-under-his-other-hat-a-conductor-s-night-of-firsts.html",
+    "section": "Arts"
   }
 ]
