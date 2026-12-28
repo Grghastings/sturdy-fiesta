@@ -1,10 +1,42 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Mark Shields Gave Us the Best of Commentary",
-    "snippet": "Readers join David Brooks in extending thanks to Mr. Shields as he steps down from his “PBS NewsHour” role. Also: Affordable housing in Midtown; my insulin pump.",
-    "pub_date": "2020-12-27T19:30:07Z",
-    "url": "https://www.nytimes.com/2020/12/27/opinion/letters/mark-shields-pbs.html",
-    "section": "Opinion"
+    "headline": "The Lasting Lessons of John Conway’s Game of Life",
+    "snippet": "Fifty years on, the mathematician’s best known (and, to him, least favorite) creation confirms that “uncertainty is the only certainty.”",
+    "pub_date": "2020-12-28T10:00:24Z",
+    "url": "https://www.nytimes.com/2020/12/28/science/math-conway-game-of-life.html",
+    "section": "Science"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "The Latest in Science Fiction and Fantasy",
+    "snippet": "Keys that open no doors, an interstellar city of God, a closetful of artificial intelligence and an eerie hotel in a snowstorm. ",
+    "pub_date": "2015-12-28T21:57:52Z",
+    "url": "https://www.nytimes.com/2016/01/03/books/review/the-latest-in-science-fiction-and-fantasy.html",
+    "section": "Books"
+  },
+  {
+    "historical_year": 2010,
+    "headline": "Young Math Wizard Stumbles Upon Oz, Deep in the Heart of the Internet",
+    "snippet": "In Mamoru Hosoda’s anime feature “Summer Wars,” Oz is a global virtual reality.",
+    "pub_date": "2010-12-28T22:42:25Z",
+    "url": "https://www.nytimes.com/2010/12/29/movies/29summer.html",
+    "section": "Movies"
+  },
+  {
+    "historical_year": 2000,
+    "headline": "Still a Long Way From Checkmate",
+    "snippet": "Forms of artificial intelligence have been arriving incrementally for decades and now abound along a spectrum ranging from washing machines that can tell how dirty a load of clothes is to machines like IBM's chess-playing computer whose output is genuinely difficult, though not impossible, to distinguish from a human's; one reason for proliferation of machine intelligence in commercial world is the seeding of the computer industry with artificial-intelligence researchers who have moved beyond academia and taken jobs at high-tech companies; photos (M)",
+    "pub_date": "2000-12-28T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/28/technology/still-a-long-way-from-checkmate.html",
+    "section": "Technology"
+  },
+  {
+    "historical_year": 2000,
+    "headline": "It’s Alive!",
+    "snippet": "In this lesson, students will learn about the developing field of artificial intelligence and create a blueprint for their own devices based on artificial intelligence technology.",
+    "pub_date": "2000-12-28T05:00:00Z",
+    "url": "https://learning.blogs.nytimes.com/2000/12/28/its-alive/",
+    "section": "Education"
   }
 ]
