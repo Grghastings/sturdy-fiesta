@@ -1,26 +1,18 @@
 [
   {
     "historical_year": 2020,
-    "headline": "Another Arrest, and Jail Time, Due to a Bad Facial Recognition Match",
-    "snippet": "A New Jersey man was accused of shoplifting and trying to hit an officer with a car. He is the third known Black man to be wrongfully arrested based on face recognition.",
-    "pub_date": "2020-12-29T17:18:00Z",
-    "url": "https://www.nytimes.com/2020/12/29/technology/facial-recognition-misidentify-jail.html",
+    "headline": "The 2020 Good Tech Awards",
+    "snippet": "This year, technology firms big and small stepped up to help with the Covid-19 pandemic and other thorny challenges.",
+    "pub_date": "2020-12-30T10:00:20Z",
+    "url": "https://www.nytimes.com/2020/12/30/technology/2020-good-tech-awards.html",
     "section": "Technology"
   },
   {
-    "historical_year": 2015,
-    "headline": "Ai Weiwei’s Instagram Dispatches From Lesbos, Greek Island at Center of Migrant Crisis",
-    "snippet": "The Chinese artist Ai Weiwei turned his Instagram account into a news feed during a visit to Lesbos this week.",
-    "pub_date": "2015-12-29T23:35:45Z",
-    "url": "https://www.nytimes.com/2015/12/30/world/europe/ai-weiweis-instagram-dispatches-from-lesbos-greek-island-at-center-of-migrant-crisis.html",
-    "section": "World"
-  },
-  {
-    "historical_year": 2015,
-    "headline": "The Most Popular Online Course Teaches You to Learn",
-    "snippet": "Critics say Massively Open Online Courses, or MOOCs, are over-hyped. But defenders say they are reaching people in unexpected ways.",
-    "pub_date": "2015-12-29T19:30:33Z",
-    "url": "https://bits.blogs.nytimes.com/2015/12/29/the-most-popular-online-course-teaches-you-to-learn/",
-    "section": "Technology"
+    "historical_year": 2020,
+    "headline": "Numbers, Knowledge and Better Set Pieces: a View Into Soccer’s Future",
+    "snippet": "F.C. Midtjylland’s search for competitive advantage has made it a place where ideas emerge. The problem is pretty soon everyone else has them, too.",
+    "pub_date": "2020-12-30T06:00:05Z",
+    "url": "https://www.nytimes.com/2020/12/30/sports/soccer/soccer-future-midtjylland.html",
+    "section": "Sports"
   }
 ]
