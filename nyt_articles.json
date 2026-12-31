@@ -1,18 +1,26 @@
 [
   {
     "historical_year": 2020,
-    "headline": "The 2020 Good Tech Awards",
-    "snippet": "This year, technology firms big and small stepped up to help with the Covid-19 pandemic and other thorny challenges.",
-    "pub_date": "2020-12-30T10:00:20Z",
-    "url": "https://www.nytimes.com/2020/12/30/technology/2020-good-tech-awards.html",
-    "section": "Technology"
+    "headline": "In the Cultural Revolution, Ai Weiwei’s Father Burned the Family’s Books",
+    "snippet": "“It confirmed in me how powerful those words printed on paper, and the images in between, could be.”",
+    "pub_date": "2020-12-31T10:00:03Z",
+    "url": "https://www.nytimes.com/2020/12/31/books/review/ai-weiwei-by-the-book-interview.html",
+    "section": "Books"
   },
   {
     "historical_year": 2020,
-    "headline": "Numbers, Knowledge and Better Set Pieces: a View Into Soccer’s Future",
-    "snippet": "F.C. Midtjylland’s search for competitive advantage has made it a place where ideas emerge. The problem is pretty soon everyone else has them, too.",
-    "pub_date": "2020-12-30T06:00:05Z",
-    "url": "https://www.nytimes.com/2020/12/30/sports/soccer/soccer-future-midtjylland.html",
+    "headline": "2020: The Year in Visual Stories and Graphics",
+    "snippet": "Selected Times graphics, visualizations and multimedia stories from the year.",
+    "pub_date": "2020-12-31T02:27:45Z",
+    "url": "https://www.nytimes.com/interactive/2020/12/30/us/2020-year-in-graphics.html",
+    "section": "U.S."
+  },
+  {
+    "historical_year": 2000,
+    "headline": "CHAMPIONS 2000; From Sydney To the Bronx, the Winners",
+    "snippet": "",
+    "pub_date": "2000-12-31T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/12/31/sports/champions-2000-from-sydney-to-the-bronx-the-winners.html",
     "section": "Sports"
   }
 ]
