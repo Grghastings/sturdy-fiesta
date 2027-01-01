@@ -1,26 +1,34 @@
 [
   {
     "historical_year": 2020,
-    "headline": "In the Cultural Revolution, Ai Weiwei’s Father Burned the Family’s Books",
-    "snippet": "“It confirmed in me how powerful those words printed on paper, and the images in between, could be.”",
-    "pub_date": "2020-12-31T10:00:03Z",
-    "url": "https://www.nytimes.com/2020/12/31/books/review/ai-weiwei-by-the-book-interview.html",
-    "section": "Books"
+    "headline": "A.I. Is Learning to Read Mammograms",
+    "snippet": "Computers that are trained to recognize patterns and interpret images may outperform humans at finding cancer on X-rays.",
+    "pub_date": "2020-01-01T18:00:07Z",
+    "url": "https://www.nytimes.com/2020/01/01/health/breast-cancer-mammogram-artificial-intelligence.html",
+    "section": "Health"
   },
   {
     "historical_year": 2020,
-    "headline": "2020: The Year in Visual Stories and Graphics",
-    "snippet": "Selected Times graphics, visualizations and multimedia stories from the year.",
-    "pub_date": "2020-12-31T02:27:45Z",
-    "url": "https://www.nytimes.com/interactive/2020/12/30/us/2020-year-in-graphics.html",
-    "section": "U.S."
+    "headline": "10 Electric Vehicles to Watch",
+    "snippet": "Sales doubled in 2019, but the industry’s tipping point — severing ties to the gas pump — still lies ahead. These cars will help make that happen.",
+    "pub_date": "2020-01-01T08:00:13Z",
+    "url": "https://www.nytimes.com/2020/01/01/business/future-electric-cars-2020.html",
+    "section": "Business"
+  },
+  {
+    "historical_year": 2015,
+    "headline": "Standouts in Tech: Drones, Virtual Reality, Instant Translation and A.I.",
+    "snippet": "Farhad Manjoo picks four products from 2014 that are bringing the future closer.",
+    "pub_date": "2015-01-01T00:26:30Z",
+    "url": "https://www.nytimes.com/2015/01/01/technology/personaltech/standouts-in-tech-drones-virtual-reality-instant-translation-and-ai.html",
+    "section": "Technology"
   },
   {
     "historical_year": 2000,
-    "headline": "CHAMPIONS 2000; From Sydney To the Bronx, the Winners",
-    "snippet": "",
-    "pub_date": "2000-12-31T05:00:00Z",
-    "url": "https://www.nytimes.com/2000/12/31/sports/champions-2000-from-sydney-to-the-bronx-the-winners.html",
-    "section": "Sports"
+    "headline": "VISIONS: IDENTITY; A Generation's Anthem: 'Smells Like Teen Pressure'",
+    "snippet": "American teenagers feel pressure to succeed at dawn of new century; photos (M)",
+    "pub_date": "2000-01-01T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/01/01/news/visions-identity-a-generation-s-anthem-smells-like-teen-pressure.html",
+    "section": "Archives"
   }
 ]
