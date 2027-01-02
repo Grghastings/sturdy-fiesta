@@ -1,34 +1,50 @@
 [
   {
     "historical_year": 2020,
-    "headline": "A.I. Is Learning to Read Mammograms",
-    "snippet": "Computers that are trained to recognize patterns and interpret images may outperform humans at finding cancer on X-rays.",
-    "pub_date": "2020-01-01T18:00:07Z",
-    "url": "https://www.nytimes.com/2020/01/01/health/breast-cancer-mammogram-artificial-intelligence.html",
-    "section": "Health"
+    "headline": "Lesson of the Day: ‘The Machines Are Learning, and So Are the Students’",
+    "snippet": "In this lesson, students will learn about how A.I. is changing education and imagine how the machine learning revolution will shape the schools of the future.",
+    "pub_date": "2020-01-02T09:00:05Z",
+    "url": "https://www.nytimes.com/2020/01/02/learning/lesson-of-the-day-the-machines-are-learning-and-so-are-the-students.html",
+    "section": "The Learning Network"
   },
   {
     "historical_year": 2020,
-    "headline": "10 Electric Vehicles to Watch",
-    "snippet": "Sales doubled in 2019, but the industry’s tipping point — severing ties to the gas pump — still lies ahead. These cars will help make that happen.",
-    "pub_date": "2020-01-01T08:00:13Z",
-    "url": "https://www.nytimes.com/2020/01/01/business/future-electric-cars-2020.html",
+    "headline": "Iraq, Carlos Ghosn, Tumbleweeds: Your Thursday Evening Briefing",
+    "snippet": "Here’s what you need to know at the end of the day.",
+    "pub_date": "2020-01-02T23:01:39Z",
+    "url": "https://www.nytimes.com/2020/01/02/briefing/iraq-carlos-ghosn-tumbleweeds.html",
+    "section": "Briefing"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "What Are Your Predictions for the New Year and the New Decade?",
+    "snippet": "What do you think will change in our world in terms of culture, politics and technology in the next 10 years?",
+    "pub_date": "2020-01-02T10:00:03Z",
+    "url": "https://www.nytimes.com/2020/01/02/learning/what-are-your-predictions-for-the-new-year-and-the-new-decade.html",
+    "section": "The Learning Network"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "Teenagers in The Times: December 2019",
+    "snippet": "Our roundup of the news stories and features about young people that have recently appeared across sections of NYTimes.com.",
+    "pub_date": "2020-01-02T21:43:19Z",
+    "url": "https://www.nytimes.com/2020/01/02/learning/teenagers-in-the-times-december-2019.html",
+    "section": "The Learning Network"
+  },
+  {
+    "historical_year": 2020,
+    "headline": "How Did Carlos Ghosn Flee Japan?",
+    "snippet": "Emerging details suggest that the former Nissan and Renault chairman owes his arrival in Lebanon to an escape plan on a grand scale.",
+    "pub_date": "2020-01-02T11:42:15Z",
+    "url": "https://www.nytimes.com/2020/01/02/business/dealbook/carlos-ghosn-japan-lebanon.html",
     "section": "Business"
   },
   {
-    "historical_year": 2015,
-    "headline": "Standouts in Tech: Drones, Virtual Reality, Instant Translation and A.I.",
-    "snippet": "Farhad Manjoo picks four products from 2014 that are bringing the future closer.",
-    "pub_date": "2015-01-01T00:26:30Z",
-    "url": "https://www.nytimes.com/2015/01/01/technology/personaltech/standouts-in-tech-drones-virtual-reality-instant-translation-and-ai.html",
-    "section": "Technology"
-  },
-  {
     "historical_year": 2000,
-    "headline": "VISIONS: IDENTITY; A Generation's Anthem: 'Smells Like Teen Pressure'",
-    "snippet": "American teenagers feel pressure to succeed at dawn of new century; photos (M)",
-    "pub_date": "2000-01-01T05:00:00Z",
-    "url": "https://www.nytimes.com/2000/01/01/news/visions-identity-a-generation-s-anthem-smells-like-teen-pressure.html",
-    "section": "Archives"
+    "headline": "JERSEY FOOTLIGHTS; Never Seen a Ruder Pesht",
+    "snippet": "Comment on The Play's the Thing, Ferenc Molnar play which will be staged by New Jersey Rep at Lumia Theater in Long Branch, NJ, beginning January 7; cast getting instruction on pronunciation of Hungarian words in play (S)",
+    "pub_date": "2000-01-02T05:00:00Z",
+    "url": "https://www.nytimes.com/2000/01/02/nyregion/jersey-footlights-never-seen-a-ruder-pesht.html",
+    "section": "New York"
   }
 ]
